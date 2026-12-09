@@ -10,6 +10,16 @@ export default defineConfig(() => {
     plugins: [
       react(),
       tailwindcss(),
+      {
+        name: 'strip-gh-pages-root-fallback',
+        apply: 'build',
+        transformIndexHtml(html: string) {
+          return html.replace(
+            /<script id="gh-pages-root-fallback">[\s\S]*?<\/script>/,
+            '',
+          );
+        },
+      },
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
