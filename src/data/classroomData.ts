@@ -1,3 +1,9 @@
+import heroClassroomImg from '../assets/images/hero_innovative_classroom_1796797754256.jpg';
+import zoneInvestigateLabImg from '../assets/images/zone_investigate_lab_1796797754797.jpg';
+import zoneCreateStudioImg from '../assets/images/zone_create_studio_1796797754634.jpg';
+import zonePresentAmphitheaterImg from '../assets/images/zone_present_amphitheater_1796797758546.jpg';
+import practiceDesignThinkingImg from '../assets/images/practice_design_thinking_1796797754991.jpg';
+
 export type ZoneId =
   | 'uretim'
   | 'arastirma'
@@ -96,7 +102,7 @@ export interface LessonPlan {
 }
 
 export const HERO_IMAGE = {
-  src: '/src/assets/images/hero_innovative_classroom_1796797754256.jpg',
+  src: heroClassroomImg,
   alt: 'Doğal gün ışığı alan, modüler ahşap masalarda işbirliği içinde çalışan öğrencilerin bulunduğu yenilikçi okul sınıfı',
   caption: 'Modüler masa kümeleri, akustik duvar panelleri ve esnek öğrenme köşeleriyle aktif öğrenme sınıfı modeli.',
 };
@@ -125,7 +131,7 @@ export const LEARNING_ZONES: LearningZone[] = [
     studentRole: 'Gözlem yapar, değişkenleri test eder, veri toplar ve kendi çıkarımlarını oluşturur.',
     recommendedAreaRatio: '%20 alan',
     idealGroupSize: '3–4 öğrenci',
-    image: '/src/assets/images/zone_investigate_lab_1796797754797.jpg',
+    image: zoneInvestigateLabImg,
     imageAlt: 'Mikroskop, robotik kitler ve dizüstü bilgisayarlarla deney yapan öğrencilerin bulunduğu araştırma bölgesi',
     diagramFocus: 'Islak zemin veya pencere kenarı laboratuvar tezgâhı',
   },
@@ -152,7 +158,7 @@ export const LEARNING_ZONES: LearningZone[] = [
     studentRole: 'Planlar, prototip üretir, test eder ve ürünü yinelemeli olarak iyileştirir.',
     recommendedAreaRatio: '%20 alan',
     idealGroupSize: '2–5 öğrenci',
-    image: '/src/assets/images/zone_create_studio_1796797754634.jpg',
+    image: zoneCreateStudioImg,
     imageAlt: '3B yazıcı, kondenser mikrofon ve tasarım çizimlerinin yer aldığı üretim stüdyosu tezgâhı',
     diagramFocus: 'Ses kayıt köşesi ve prototip çalışma tezgâhı',
   },
@@ -178,7 +184,7 @@ export const LEARNING_ZONES: LearningZone[] = [
     studentRole: 'Çalışmasını sunar, soruları yanıtlar ve diğer grupların sunumlarını eleştirel gözle değerlendirir.',
     recommendedAreaRatio: '%18 alan',
     idealGroupSize: 'Tüm sınıf (15–28)',
-    image: '/src/assets/images/zone_present_amphitheater_1796797758546.jpg',
+    image: zonePresentAmphitheaterImg,
     imageAlt: 'Ahşap basamaklı oturma düzeni ve etkileşimli ekranıyla sınıf içi sunum amfisi',
     diagramFocus: 'Yarım daire basamaklı oturma ve ana ekran',
   },
@@ -377,7 +383,7 @@ export const CLASSROOM_PRACTICES: ClassroomPractice[] = [
     resourceLevel: 'Düşük Maliyetli',
     summary:
       'Öğrenciler gerçek bir okul veya mahalle sorununu empati kurarak tanımlar, hızlı fikir üretir, kartondan prototip geliştirir ve arkadaşlarının geri bildirimiyle test eder.',
-    image: '/src/assets/images/practice_design_thinking_1796797754991.jpg',
+    image: practiceDesignThinkingImg,
     imageAlt: 'Yapışkanlı notlar, eskiz çizimleri ve karton köprü prototipi üzerinde çalışan öğrenciler',
     preparation: [
       'Her grup masasına 5 aşamalı (Empati, Tanımlama, Fikir Üretme, Prototip, Test) büyük şablon kâğıdı serin.',
